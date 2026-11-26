@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0C0A09" />
+
+  <title>Janvi Gupta — Full-Stack Developer & AI/ML</title>
+  <meta name="description" content="Janvi Gupta — CS student at JIIT Noida. Building full-stack applications and AI-powered tools that solve real-world problems." />
+  <meta name="keywords" content="Janvi Gupta, full stack developer, AI ML, Next.js, React, Python, JIIT, portfolio" />
+  <meta name="author" content="Janvi Gupta" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Janvi Gupta — Full-Stack Developer & AI/ML" />
+  <meta property="og:description" content="Building full-stack applications and AI-powered tools that solve real-world problems." />
+  <meta property="og:url" content="https://janvigupta.dev" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Janvi Gupta — Full-Stack Developer & AI/ML" />
+  <meta name="twitter:description" content="Building full-stack applications and AI-powered tools that solve real-world problems." />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://janvigupta.dev" />
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23FF5400'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Georgia,serif' font-size='16' font-style='italic' fill='white'>J</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════ LOADER ══════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">
+      <span class="l-j">J</span><span class="l-g">G</span>
+    </div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ══════════ CURSOR ══════════ -->
+  <div id="cursor" aria-hidden="true">
+    <div class="c-dot"></div>
+    <div class="c-ring"></div>
+    <div class="c-text"></div>
+  </div>
+
+  <!-- ══════════ NAV ══════════ -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-wrap">
+      <a href="#hero" class="nav-brand" aria-label="Home">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="28" height="28" rx="7" fill="#FF5400"/>
+          <text x="14" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-style="italic" fill="white">J</text>
+        </svg>
+        <span>Janvi Gupta</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#work" class="nl">Work</a></li>
+        <li><a href="#flow" class="nl">Specialization</a></li>
+        <li><a href="#about" class="nl">About</a></li>
+        <li><a href="#skills" class="nl">Skills</a></li>
+        <li><a href="#coding" class="nl">Coding</a></li>
+        <li><a href="#contact" class="nl">Contact</a></li>
+      </ul>
+
+      <a href="https://drive.google.com/file/d/1ll0p7CNaYZpB0jEC5F8L6YZbCh8aLv6n/view?usp=sharing"
+         target="_blank" rel="noopener noreferrer" class="nav-cta">
+        Resume <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <ul role="list">
+        <li><a href="#work" class="nd-link">Work</a></li>
+        <li><a href="#about" class="nd-link">About</a></li>
+        <li><a href="#skills" class="nd-link">Skills</a></li>
+        <li><a href="#coding" class="nd-link">Coding</a></li>
+        <li><a href="#contact" class="nd-link">Contact</a></li>
+      </ul>
+      <a href="https://drive.google.com/file/d/1ll0p7CNaYZpB0jEC5F8L6YZbCh8aLv6n/view?usp=sharing"
+         target="_blank" rel="noopener noreferrer" class="nd-resume">
+        Download Resume ↗
+      </a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ══════════ HERO ══════════ -->
+    <section id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-tag" data-reveal>
+          <span class="tag-dot"></span>
+          Available for opportunities
+        </div>
+
+        <h1 class="hero-h1">
+          <span class="h1-row" data-reveal>
+            <em>Full-Stack</em>
+          </span>
+          <span class="h1-row" data-reveal>
+            Developer
+          </span>
+          <span class="h1-row h1-accent" data-reveal>
+            &amp; AI Builder
+            <svg class="h1-line" viewBox="0 0 320 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 8 Q40 2 80 8 Q120 14 160 8 Q200 2 240 8 Q280 14 316 8" stroke="#FF5400" stroke-width="3" stroke-linecap="round" fill="none"/>
+            </svg>
+          </span>
+        </h1>
+
+        <p class="hero-desc" data-reveal>
+          CS student at <strong>JIIT, Noida</strong> — building practical software that sits at the intersection of full-stack engineering and artificial intelligence. Five shipped projects, competitive programmer, open-source contributor.
+        </p>
+
+        <div class="hero-actions" data-reveal>
+          <a href="#work" class="btn-primary">
+            <span>See my work</span>
+            <svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </a>
+          <a href="#contact" class="btn-outline">Let's talk</a>
+        </div>
+
+        <div class="hero-profiles" data-reveal>
+          <a href="https://github.com/janviii09" target="_blank" rel="noopener noreferrer" class="hp-link" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <span class="hp-sep" aria-hidden="true">/</span>
+          <a href="https://www.linkedin.com/in/janvii09/" target="_blank" rel="noopener noreferrer" class="hp-link" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <span class="hp-sep" aria-hidden="true">/</span>
+          <a href="https://leetcode.com/u/_janvigupta_0916/" target="_blank" rel="noopener noreferrer" class="hp-link" aria-label="LeetCode">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+            LeetCode
+          </a>
+        </div>
+      </div>
+
+      <!-- Right side ambient orbs -->
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <!-- Floating tech pills -->
+        <div class="tech-pill tp-1">Next.js</div>
+        <div class="tech-pill tp-2">FastAPI</div>
+        <div class="tech-pill tp-3">LangChain</div>
+        <div class="tech-pill tp-4">RAG &amp; FAISS</div>
+        <div class="tech-pill tp-5">PostgreSQL</div>
+        <div class="tech-pill tp-6">Docker</div>
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="hero-scroll" aria-hidden="true">
+        <div class="scroll-track"><div class="scroll-thumb"></div></div>
+        <span>scroll</span>
+      </div>
+    </section>
+
+    <!-- ══════════ MARQUEE ══════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="mq-track">
+        <div class="mq-inner">
+          <span>Full-Stack Development</span><span class="mq-sep">✦</span>
+          <span>AI / ML Engineering</span><span class="mq-sep">✦</span>
+          <span>Competitive Programming</span><span class="mq-sep">✦</span>
+          <span>System Design</span><span class="mq-sep">✦</span>
+          <span>Open Source</span><span class="mq-sep">✦</span>
+          <span>Full-Stack Development</span><span class="mq-sep">✦</span>
+          <span>AI / ML Engineering</span><span class="mq-sep">✦</span>
+          <span>Competitive Programming</span><span class="mq-sep">✦</span>
+          <span>System Design</span><span class="mq-sep">✦</span>
+          <span>Open Source</span><span class="mq-sep">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════ WORK ══════════ -->
+    <section id="work">
+      <div class="section-head container">
+        <div class="sh-label" data-reveal>03 — Selected Work</div>
+        <h2 class="sh-title" data-reveal>Projects that<br/><em>ship.</em></h2>
+      </div>
+
+      <!-- Project: AshaLink -->
+      <article class="project featured" id="p-ashalink" data-reveal>
+        <div class="container">
+          <div class="proj-layout">
+            <div class="proj-info">
+              <div class="proj-top">
+                <span class="proj-idx">01</span>
+                <span class="proj-pill feat">Featured</span>
+              </div>
+              <h3 class="proj-name">AshaLink</h3>
+              <p class="proj-type">AI-Powered Elderly Care Platform</p>
+              <p class="proj-desc">
+                AshaLink bridges families separated by distance from their elderly loved ones. An AI companion with RAG-based contextual memory handles voice and text interactions, while ML anomaly detection silently monitors activity patterns — triggering SOS alerts when it matters most. Medicine identification via OCR, sentiment analysis, and community support complete the ecosystem.
+              </p>
+              <ul class="proj-features">
+                <li>AI companion with Retrieval-Augmented Generation</li>
+                <li>Voice interaction via ElevenLabs TTS</li>
+                <li>ML-based activity anomaly detection</li>
+                <li>Real-time SOS crisis alert system</li>
+                <li>Medicine identification (OCR + Vision AI)</li>
+                <li>Sentiment analysis &amp; community support</li>
+              </ul>
+              <div class="proj-stack">
+                <span>Next.js</span><span>TypeScript</span><span>FastAPI</span>
+                <span>Python</span><span>Gemini API</span><span>Scikit-learn</span>
+                <span>Twilio</span><span>Groq</span><span>ElevenLabs</span>
+              </div>
+              <div class="proj-actions">
+                <a href="https://github.com/janviii09/AshaLink" target="_blank" rel="noopener noreferrer" class="pa-link pa-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  View Source
+                </a>
+              </div>
+            </div>
+            <div class="proj-visual">
+              <div class="pv-card ashalink-card">
+                <div class="pvc-chrome">
+                  <div class="pvc-dots"><i></i><i></i><i></i></div>
+                  <span class="pvc-url">ashalink.app</span>
+                </div>
+                <div class="pvc-body">
+                  <div class="asha-header">
+                    <div class="asha-avatar">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="7" r="3.5" stroke="#FF5400" stroke-width="1.5"/><path d="M3 17c0-3.314 3.134-6 7-6s7 2.686 7 6" stroke="#FF5400" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <div class="asha-info">
+                      <span class="asha-name">Asha AI Companion</span>
+                      <span class="asha-status"><i class="live-dot"></i> Active</span>
+                    </div>
+                  </div>
+                  <div class="asha-vitals">
+                    <div class="vital-chip">
+                      <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 6h2l1.5-3L6 9l1.5-5L9 6h2" stroke="#22c55e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      Vitals Normal
+                    </div>
+                    <div class="vital-chip">
+                      <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="4.5" stroke="#FF5400" stroke-width="1.2"/><path d="M6 4v2.5l1.5 1" stroke="#FF5400" stroke-width="1.2" stroke-linecap="round"/></svg>
+                      Activity Tracked
+                    </div>
+                  </div>
+                  <div class="asha-chat">
+                    <div class="chat-msg ai">Good morning! Ready for your medication reminder? 💊</div>
+                    <div class="chat-msg user">Yes, thank you Asha.</div>
+                    <div class="chat-msg ai">Sent an alert to your daughter. Stay well! 🌸</div>
+                    <div class="chat-typing"><i></i><i></i><i></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project: TravelAI -->
+      <article class="project" id="p-travelai" data-reveal>
+        <div class="container">
+          <div class="proj-layout proj-layout--flip">
+            <div class="proj-visual">
+              <div class="pv-card travel-card">
+                <div class="pvc-chrome">
+                  <div class="pvc-dots"><i></i><i></i><i></i></div>
+                  <span class="pvc-url">travelai.app</span>
+                </div>
+                <div class="pvc-body">
+                  <div class="travel-search">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4.5" stroke="currentColor" stroke-width="1.3"/><path d="M9.5 9.5l3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                    <span>Where to next?</span>
+                  </div>
+                  <div class="travel-recs">
+                    <div class="travel-card-item">
+                      <div class="tci-img" style="background:linear-gradient(135deg,#667eea,#764ba2)">🗼</div>
+                      <div class="tci-info"><strong>Paris, France</strong><span>7 days · AI curated</span></div>
+                      <span class="tci-score">★ 4.9</span>
+                    </div>
+                    <div class="travel-card-item">
+                      <div class="tci-img" style="background:linear-gradient(135deg,#f093fb,#f5576c)">🏯</div>
+                      <div class="tci-info"><strong>Kyoto, Japan</strong><span>5 days · Trending</span></div>
+                      <span class="tci-score">★ 4.8</span>
+                    </div>
+                    <div class="travel-card-item">
+                      <div class="tci-img" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">🏔️</div>
+                      <div class="tci-info"><strong>Swiss Alps</strong><span>4 days · Adventure</span></div>
+                      <span class="tci-score">★ 4.7</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="proj-info">
+              <div class="proj-top">
+                <span class="proj-idx">02</span>
+              </div>
+              <h3 class="proj-name">TravelAI</h3>
+              <p class="proj-type">AI-Powered Travel Planning & ML Analytics</p>
+              <p class="proj-desc">
+                A microservices-based platform delivering personalised travel experiences through collaborative filtering, NLP query understanding, and real-time recommendations. Integrated ML models for house price prediction extend its utility beyond travel planning into real-estate analytics.
+              </p>
+              <ul class="proj-features">
+                <li>Collaborative filtering recommendation engine</li>
+                <li>NLP for natural language trip queries</li>
+                <li>Smart group travel planning</li>
+                <li>House price prediction (ML)</li>
+                <li>Microservices with Django + Flask</li>
+                <li>Redis caching &amp; Docker deployment</li>
+              </ul>
+              <div class="proj-stack">
+                <span>Vue.js</span><span>TypeScript</span><span>Django</span>
+                <span>Flask</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span>
+              </div>
+              <div class="proj-actions">
+                <a href="https://github.com/janviii09/TravelAI" target="_blank" rel="noopener noreferrer" class="pa-link pa-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  View Source
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project: Real-Time Chat -->
+      <article class="project" id="p-chat" data-reveal>
+        <div class="container">
+          <div class="proj-layout">
+            <div class="proj-info">
+              <div class="proj-top">
+                <span class="proj-idx">03</span>
+              </div>
+              <h3 class="proj-name">Real-Time Chat</h3>
+              <p class="proj-type">WebSocket-Powered Messaging Application</p>
+              <p class="proj-desc">
+                A live bidirectional messaging application built on raw WebSocket protocol over Node.js. Delivers instant message broadcast across browser sessions with live user presence indicators and a clean, responsive interface.
+              </p>
+              <ul class="proj-features">
+                <li>Bidirectional real-time messaging (WebSocket)</li>
+                <li>Live user presence &amp; online indicators</li>
+                <li>Multi-room support</li>
+                <li>Responsive, mobile-first UI</li>
+              </ul>
+              <div class="proj-stack">
+                <span>Node.js</span><span>Express.js</span><span>WebSocket</span>
+                <span>JavaScript</span><span>HTML/CSS</span>
+              </div>
+              <div class="proj-actions">
+                <a href="https://github.com/janviii09/Real-Time-Chat-Application" target="_blank" rel="noopener noreferrer" class="pa-link pa-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  View Source
+                </a>
+              </div>
+            </div>
+            <div class="proj-visual">
+              <div class="pv-card chat-card">
+                <div class="pvc-chrome">
+                  <div class="pvc-dots"><i></i><i></i><i></i></div>
+                  <span class="pvc-url">chat.local:3000</span>
+                </div>
+                <div class="pvc-body">
+                  <div class="chat-sidebar">
+                    <div class="cs-room active"># general</div>
+                    <div class="cs-room"># random</div>
+                    <div class="cs-users"><i class="live-dot"></i> 4 online</div>
+                  </div>
+                  <div class="chat-main">
+                    <div class="cm-msg"><strong>alice</strong><span>Hey everyone! 👋</span></div>
+                    <div class="cm-msg"><strong>bob</strong><span>Hey! How's it going?</span></div>
+                    <div class="cm-msg you"><strong>you</strong><span>Building something cool 🚀</span></div>
+                    <div class="cm-input">Type a message…</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: LARA Legal Assistant -->
+      <article class="project" id="p-lara" data-reveal>
+        <div class="container">
+          <div class="proj-layout proj-layout--flip">
+            <div class="proj-visual">
+              <div class="pv-card lara-card">
+                <div class="pvc-chrome">
+                  <div class="pvc-dots"><i></i><i></i><i></i></div>
+                  <span class="pvc-url">lara-legal.ai</span>
+                </div>
+                <div class="pvc-body">
+                  <div class="lara-head">
+                    <span class="lara-badge-pill">⚖️ Indian Law RAG Engine</span>
+                    <span class="live-dot"></span>
+                  </div>
+                  <div class="lara-query-box">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4.5" stroke="currentColor" stroke-width="1.3"/><path d="M9.5 9.5l3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                    <span>Query: Section 420 IPC provisions &amp; bail conditions...</span>
+                  </div>
+                  <div class="lara-results">
+                    <div class="lara-res-item">
+                      <div class="lri-tag">FAISS Citation #1</div>
+                      <p>Retrieved 3 matched statutes with 98.4% cosine similarity.</p>
+                    </div>
+                    <div class="lara-res-item active">
+                      <div class="lri-tag">RAG Synthesizer</div>
+                      <p>Synthesizing legal advisory summary with constitutional cross-references.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="proj-info">
+              <div class="proj-top">
+                <span class="proj-idx">04</span>
+                <span class="proj-pill contrib-tag">Core Contributor</span>
+              </div>
+              <h3 class="proj-name">LARA — Legal Assistant</h3>
+              <p class="proj-type">AI-Powered Legal Research &amp; RAG System</p>
+              <p class="proj-desc">
+                An AI-driven legal intelligence assistant engineered for Indian law queries (IPC, CrPC, BNS, and Constitution). Contributed to the document ingestion and FAISS vector embedding pipeline, prompt engineering, and conversational chat interface to deliver legally accurate citations without hallucination.
+              </p>
+              <ul class="proj-features">
+                <li>RAG retrieval pipeline powered by LangChain &amp; FAISS</li>
+                <li>Document ingestion &amp; chunking of Indian penal &amp; civil codes</li>
+                <li>Statute section citation matching with similarity scoring</li>
+                <li>Interactive legal query workbench built with Streamlit &amp; Python</li>
+              </ul>
+              <div class="proj-stack">
+                <span>Python</span><span>LangChain</span><span>FAISS</span>
+                <span>RAG</span><span>OpenAI/Groq</span><span>Streamlit</span>
+              </div>
+              <div class="proj-actions">
+                <a href="https://github.com/janviii09/LARA-legal-Assistant" target="_blank" rel="noopener noreferrer" class="pa-link pa-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Additional Featured Work: FashionRenewal Showcase Banner -->
+      <div class="container project-highlight-card" data-reveal>
+        <a href="https://github.com/janviii09/FashionRenewal" target="_blank" rel="noopener noreferrer" class="ph-inner">
+          <div class="ph-meta">
+            <span class="ph-tag">05 · ECO PLATFORM</span>
+            <span class="ph-icon">🌿</span>
+          </div>
+          <div class="ph-content">
+            <h4 class="ph-title">FashionRenewal</h4>
+            <p class="ph-desc">
+              Sustainable circular fashion e-commerce ecosystem empowering conscious consumers with item upcycling, wardrobe swap mechanics, and carbon-offset tracking.
+            </p>
+            <div class="ph-stack">
+              <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Cloudinary</span><span>Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="ph-action">
+            <span class="ph-btn-circle">
+              <svg width="18" height="18" viewBox="0 0 16 16"><path d="M3 13L13 3M13 3H7M13 3V9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ══════════ WHAT I DO / CRAZY WORKFLOW TRACK (TWO26 STYLE) ══════════ -->
+    <section id="flow">
+      <div class="container flow-container">
+        <div class="flow-header" data-reveal>
+          <div class="flow-subtitle">CORE CAPABILITIES</div>
+          <h2 class="flow-title">THIS IS MY<br/><span>SPECIALIZATION</span></h2>
+        </div>
+
+        <!-- Interactive SVG Snake Track -->
+        <div class="flow-canvas" id="flowCanvas">
+          <svg class="flow-svg" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <!-- Background faint guide path -->
+            <path class="flow-path-bg" d="M 1160 50 C 950 40, 780 140, 720 280 C 650 440, 830 520, 870 380 C 890 280, 800 210, 680 230 C 500 260, 420 440, 360 540 C 290 660, 380 770, 520 830 C 680 890, 860 880, 1020 840" />
+            <!-- Active glowing orange path animated on scroll -->
+            <path class="flow-path-active" id="flowPathActive" d="M 1160 50 C 950 40, 780 140, 720 280 C 650 440, 830 520, 870 380 C 890 280, 800 210, 680 230 C 500 260, 420 440, 360 540 C 290 660, 380 770, 520 830 C 680 890, 860 880, 1020 840" />
+          </svg>
+
+          <!-- Node 1: AI & LLM Systems -->
+          <div class="flow-item flow-item-1" data-reveal>
+            <div class="flow-badge-icon">
+              <span class="fbi-emoji">💡</span>
+            </div>
+            <div class="flow-text-group">
+              <h3 class="flow-label-big">AI &amp; LLM <span>SYSTEMS</span></h3>
+              <div class="flow-speech-bubble">
+                I build autonomous agentic workflows, multi-step RAG pipelines with FAISS, and LangGraph architectures that give models real agency.
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 2: Full-Stack Architecture -->
+          <div class="flow-item flow-item-2" data-reveal>
+            <div class="flow-badge-icon">
+              <span class="fbi-emoji">⚡</span>
+            </div>
+            <div class="flow-text-group">
+              <h3 class="flow-label-big">FULL-STACK <span>ARCHITECTURE</span></h3>
+              <div class="flow-speech-bubble">
+                High-performance Next.js and FastAPI applications with clean REST/WebSocket layers, secure JWT/RBAC auth, and Prisma/PostgreSQL backbones.
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 3: Real-Time & Systems -->
+          <div class="flow-item flow-item-3" data-reveal>
+            <div class="flow-badge-icon">
+              <span class="fbi-emoji">🚀</span>
+            </div>
+            <div class="flow-text-group">
+              <h3 class="flow-label-big">REAL-TIME <span>&amp; SCALE</span></h3>
+              <div class="flow-speech-bubble">
+                Low-latency bi-directional messaging, Docker containerization, and production deployment across Vercel, Railway, and AWS.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ ABOUT ══════════ -->
+    <section id="about">
+      <div class="container">
+        <div class="about-wrap">
+          <div class="about-left" data-reveal>
+            <div class="sh-label">02 — About</div>
+            <h2 class="about-h2">Hi, I'm Janvi.<br/><em>Nice to meet you.</em></h2>
+            
+            <div class="about-photo-card">
+              <div class="about-photo-frame">
+                <img src="assets/images/janvi.jpg" alt="Janvi Gupta - Full-Stack Developer & AI/ML" class="about-img" />
+                <div class="about-photo-badge">
+                  <span class="live-dot"></span> Open to roles
+                </div>
+              </div>
+            </div>
+
+            <div class="about-edu-block">
+              <div class="aeb-icon">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2L2 7l9 5 9-5-9-5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M2 7v8M20 7v8M6 9.5v5a5 5 0 0010 0v-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <strong>B.Tech — Computer Science &amp; Engineering</strong>
+                <span>Jaypee Institute of Information Technology, Noida</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-right" data-reveal>
+            <p class="about-p">
+              I'm a Computer Science student passionate about crafting software that lives at the intersection of <strong>full-stack engineering</strong> and <strong>artificial intelligence</strong>. I enjoy building things that actually solve problems — not just prototypes that look good in slides.
+            </p>
+            <p class="about-p">
+              My work spans production-grade web applications, ML-integrated backends, and real-time systems. I'm equally drawn to <strong>competitive programming</strong> — it's how I keep my algorithmic thinking sharp.
+            </p>
+            <p class="about-p">
+              I'm always exploring what's next — whether it's deploying a model, designing a clean API, or contributing to open source.
+            </p>
+
+            <div class="about-links">
+              <a href="https://www.linkedin.com/in/janvii09/" target="_blank" rel="noopener noreferrer" class="al-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/janviii09" target="_blank" rel="noopener noreferrer" class="al-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://drive.google.com/file/d/1ll0p7CNaYZpB0jEC5F8L6YZbCh8aLv6n/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="al-btn al-btn--accent">
+                Resume ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ SKILLS ══════════ -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div class="sh-label" data-reveal>04 — Arsenal</div>
+          <h2 class="sh-title" data-reveal>Technical<br/><em>competencies.</em></h2>
+          <p class="sh-sub" data-reveal>Battle-tested languages, cutting-edge AI architectures, and resilient backend systems used across my projects.</p>
+        </div>
+
+        <div class="tech-arsenal-grid" data-reveal>
+          <!-- Card 1: AI & LLMs -->
+          <div class="arsenal-card arsenal-card--highlight">
+            <div class="ac-header">
+              <span class="ac-icon">🧠</span>
+              <div>
+                <span class="ac-category">SPECIALIZATION</span>
+                <h3 class="ac-title">AI &amp; LLMs</h3>
+              </div>
+            </div>
+            <p class="ac-desc">Building autonomous agents, context-aware embeddings, and RAG pipelines.</p>
+            <div class="ac-pills">
+              <span class="pill-hot">LangGraph</span>
+              <span class="pill-hot">LangChain</span>
+              <span class="pill-hot">RAG</span>
+              <span class="pill-hot">FAISS</span>
+              <span>Scikit-learn</span>
+              <span>Prompt Engineering</span>
+              <span>Agentic Workflows</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Languages -->
+          <div class="arsenal-card">
+            <div class="ac-header">
+              <span class="ac-icon">{ }</span>
+              <div>
+                <span class="ac-category">FOUNDATION</span>
+                <h3 class="ac-title">Languages</h3>
+              </div>
+            </div>
+            <p class="ac-desc">Strong object-oriented design, algorithmic typing, and database query mastery.</p>
+            <div class="ac-pills">
+              <span class="pill-strong">C++</span>
+              <span class="pill-strong">Java</span>
+              <span class="pill-strong">Python</span>
+              <span>TypeScript</span>
+              <span>JavaScript</span>
+              <span>SQL</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Backend & Frameworks -->
+          <div class="arsenal-card">
+            <div class="ac-header">
+              <span class="ac-icon">⚙️</span>
+              <div>
+                <span class="ac-category">CORE STACK</span>
+                <h3 class="ac-title">Backend &amp; Frameworks</h3>
+              </div>
+            </div>
+            <p class="ac-desc">Robust server architectures, reactive single-page frontends, and styled UI engines.</p>
+            <div class="ac-pills">
+              <span class="pill-strong">Next.js</span>
+              <span class="pill-strong">FastAPI</span>
+              <span>React.js</span>
+              <span>Node.js</span>
+              <span>Tailwind CSS</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Databases & Systems -->
+          <div class="arsenal-card">
+            <div class="ac-header">
+              <span class="ac-icon">▦</span>
+              <div>
+                <span class="ac-category">ARCHITECTURE</span>
+                <h3 class="ac-title">Databases &amp; Systems</h3>
+              </div>
+            </div>
+            <p class="ac-desc">Scalable schema modeling, ACID transactions, relational joins, and secure token auth.</p>
+            <div class="ac-pills">
+              <span>PostgreSQL</span>
+              <span>MongoDB</span>
+              <span>Prisma</span>
+              <span>NestJS</span>
+              <span>REST APIs</span>
+              <span>JWT</span>
+              <span>RBAC</span>
+            </div>
+          </div>
+
+          <!-- Card 5: Cloud, DevOps & Tools -->
+          <div class="arsenal-card arsenal-card--full">
+            <div class="ac-header">
+              <span class="ac-icon">☁️</span>
+              <div>
+                <span class="ac-category">DEVOPS &amp; DEPLOYMENT</span>
+                <h3 class="ac-title">Cloud, DevOps &amp; Infrastructure</h3>
+              </div>
+            </div>
+            <p class="ac-desc">Containerization, CI/CD pipelines, image CDNs, and multi-cloud platform hosting.</p>
+            <div class="ac-pills">
+              <span class="pill-strong">Docker</span>
+              <span class="pill-strong">AWS</span>
+              <span>Git</span>
+              <span>Postman</span>
+              <span>Cloudinary</span>
+              <span>Vercel</span>
+              <span>Railway</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CODING ══════════ -->
+    <section id="coding">
+      <div class="container">
+        <div class="section-head">
+          <div class="sh-label" data-reveal>04 — Problem Solving</div>
+          <h2 class="sh-title" data-reveal>Coding<br/><em>profiles.</em></h2>
+          <p class="sh-sub" data-reveal>Find me across competitive programming platforms — click any card to view live stats and rankings.</p>
+        </div>
+
+        <div class="coding-grid" data-reveal>
+          <a href="https://github.com/janviii09" target="_blank" rel="noopener noreferrer" class="cg-card" data-platform="github">
+            <div class="cg-top">
+              <div class="cg-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </div>
+              <svg class="cg-arr" width="14" height="14" viewBox="0 0 14 14"><path d="M2 12L12 2M12 2H6M12 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="cg-name">GitHub</div>
+            <div class="cg-handle">@janviii09</div>
+            <p class="cg-desc">Source code, projects &amp; contributions</p>
+          </a>
+
+          <a href="https://leetcode.com/u/_janvigupta_0916/" target="_blank" rel="noopener noreferrer" class="cg-card" data-platform="leetcode">
+            <div class="cg-top">
+              <div class="cg-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+              </div>
+              <svg class="cg-arr" width="14" height="14" viewBox="0 0 14 14"><path d="M2 12L12 2M12 2H6M12 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="cg-name">LeetCode</div>
+            <div class="cg-handle">@_janvigupta_0916</div>
+            <p class="cg-desc">DSA &amp; algorithm practice</p>
+          </a>
+
+          <a href="https://codeforces.com/profile/janvi_0912" target="_blank" rel="noopener noreferrer" class="cg-card" data-platform="codeforces">
+            <div class="cg-top">
+              <div class="cg-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 7.5C5.328 7.5 6 8.172 6 9v10.5c0 .828-.672 1.5-1.5 1.5h-3C.672 21 0 20.328 0 19.5V9c0-.828.672-1.5 1.5-1.5h3zm9-4.5c.828 0 1.5.672 1.5 1.5V19.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5V4.5C9 3.672 9.672 3 10.5 3h3zm9 7.5c.828 0 1.5.672 1.5 1.5v9c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5v-9c0-.828.672-1.5 1.5-1.5h3z"/></svg>
+              </div>
+              <svg class="cg-arr" width="14" height="14" viewBox="0 0 14 14"><path d="M2 12L12 2M12 2H6M12 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="cg-name">Codeforces</div>
+            <div class="cg-handle">@janvi_0912</div>
+            <p class="cg-desc">Competitive programming &amp; contests</p>
+          </a>
+
+          <a href="https://www.codechef.com/users/janvi0912" target="_blank" rel="noopener noreferrer" class="cg-card" data-platform="codechef">
+            <div class="cg-top">
+              <div class="cg-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/></svg>
+              </div>
+              <svg class="cg-arr" width="14" height="14" viewBox="0 0 14 14"><path d="M2 12L12 2M12 2H6M12 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="cg-name">CodeChef</div>
+            <div class="cg-handle">@janvi0912</div>
+            <p class="cg-desc">Competitive programming &amp; ratings</p>
+          </a>
+        </div>
+
+        <p class="coding-note" data-reveal>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.2"/><path d="M7 6v4M7 4.5v.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          Live ratings &amp; problem counts are updated directly on each platform. Click any card to view current stats.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ CONTACT ══════════ -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-wrap" data-reveal>
+          <div class="contact-left">
+            <div class="sh-label">05 — Contact</div>
+            <h2 class="contact-h2">
+              Let's build<br/>
+              <em>something</em><br/>
+              together.
+            </h2>
+            <p class="contact-sub">
+              Open to full-time roles, internships, collaborations, and interesting projects. Drop me a message on LinkedIn or check out my work on GitHub.
+            </p>
+          </div>
+
+          <div class="contact-right">
+            <div class="contact-cards">
+              <a href="https://www.linkedin.com/in/janvii09/" target="_blank" rel="noopener noreferrer" class="cc-item">
+                <div class="cci-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </div>
+                <div class="cci-body">
+                  <span class="cci-label">LinkedIn</span>
+                  <span class="cci-val">linkedin.com/in/janvii09</span>
+                </div>
+                <svg class="cci-arr" width="16" height="16" viewBox="0 0 16 16"><path d="M3 13L13 3M13 3H7M13 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+
+              <a href="https://github.com/janviii09" target="_blank" rel="noopener noreferrer" class="cc-item">
+                <div class="cci-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                </div>
+                <div class="cci-body">
+                  <span class="cci-label">GitHub</span>
+                  <span class="cci-val">github.com/janviii09</span>
+                </div>
+                <svg class="cci-arr" width="16" height="16" viewBox="0 0 16 16"><path d="M3 13L13 3M13 3H7M13 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+
+              <a href="https://drive.google.com/file/d/1ll0p7CNaYZpB0jEC5F8L6YZbCh8aLv6n/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cc-item cc-item--accent">
+                <div class="cci-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+                </div>
+                <div class="cci-body">
+                  <span class="cci-label">Resume</span>
+                  <span class="cci-val">Download PDF ↗</span>
+                </div>
+                <svg class="cci-arr" width="16" height="16" viewBox="0 0 16 16"><path d="M3 13L13 3M13 3H7M13 3V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-wrap">
+        <div class="footer-left">
+          <a href="#hero" class="footer-brand" aria-label="Back to top">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="7" fill="#FF5400"/><text x="14" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-style="italic" fill="white">J</text></svg>
+            Janvi Gupta
+          </a>
+          <p class="footer-tagline">Full-Stack Developer &amp; AI/ML Enthusiast · JIIT, Noida</p>
+        </div>
+        <div class="footer-center" aria-hidden="true">
+          <div class="footer-bounce">
+            <span>Built with care</span>
+            <span class="fb-heart">♥</span>
+          </div>
+        </div>
+        <div class="footer-right">
+          <a href="https://github.com/janviii09" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+          <a href="https://www.linkedin.com/in/janvii09/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+          <a href="https://leetcode.com/u/_janvigupta_0916/" target="_blank" rel="noopener noreferrer" class="footer-link">LeetCode</a>
+          <span class="footer-copy">© 2024</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
