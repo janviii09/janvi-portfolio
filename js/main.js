@@ -201,35 +201,39 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ─── Interactive 3D Mockup Tilt Effect ─── */
-  const tiltCards = document.querySelectorAll('.pv-card');
-  tiltCards.forEach((card) => {
-    card.addEventListener('mousemove', (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
+  if (window.matchMedia('(hover: hover)').matches) {
+    const tiltCards = document.querySelectorAll('.pv-card');
+    tiltCards.forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        if (window.innerWidth <= 860) return;
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
 
-      if (typeof gsap !== 'undefined') {
-        gsap.to(card, {
-          rotationY: x * 10,
-          rotationX: -y * 6,
-          duration: 0.4,
-          ease: 'power1.out',
-          transformPerspective: 1000
-        });
-      }
-    });
+        if (typeof gsap !== 'undefined') {
+          gsap.to(card, {
+            rotationY: x * 10,
+            rotationX: -y * 6,
+            duration: 0.4,
+            ease: 'power1.out',
+            transformPerspective: 1000
+          });
+        }
+      });
 
-    card.addEventListener('mouseleave', () => {
-      if (typeof gsap !== 'undefined') {
-        gsap.to(card, {
-          rotationY: 0,
-          rotationX: 0,
-          duration: 0.6,
-          ease: 'power2.out'
-        });
-      }
+      card.addEventListener('mouseleave', () => {
+        if (window.innerWidth <= 860) return;
+        if (typeof gsap !== 'undefined') {
+          gsap.to(card, {
+            rotationY: 0,
+            rotationX: 0,
+            duration: 0.6,
+            ease: 'power2.out'
+          });
+        }
+      });
     });
-  });
+  }
 
   /* ─── Smooth Navigation Scroll ─── */
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {

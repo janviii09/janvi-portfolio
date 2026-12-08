@@ -6,7 +6,7 @@
 /* ── Reset ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { overflow-x: hidden; }
+body { overflow-x: clip; }
 a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
 img, svg { display: block; }
@@ -476,6 +476,8 @@ body.c-view .c-text { opacity: 1; }
   .proj-layout--flip .proj-info,
   .proj-layout--flip .proj-visual { order: unset; }
   .proj-visual { order: -1; }
+  .pv-card,
+  .proj-layout--flip .pv-card { transform: none; }
 }
 
 /* Featured stripe */
@@ -981,9 +983,12 @@ body.c-view .c-text { opacity: 1; }
   display: grid; grid-template-columns: 1fr 1.3fr;
   gap: clamp(40px,7vw,100px); align-items: start;
 }
-@media (max-width: 768px) { .about-wrap { grid-template-columns: 1fr; } }
-
 .about-left { position: sticky; top: 100px; }
+@media (max-width: 768px) {
+  .about-wrap { grid-template-columns: 1fr; gap: 36px; }
+  .about-left { position: static; top: auto; }
+  .about-photo-frame { max-width: 340px; }
+}
 .about-h2 {
   font-family: var(--serif); font-style: italic;
   font-size: clamp(2.5rem, 5vw, 4rem);
@@ -1357,6 +1362,7 @@ body.c-view .c-text { opacity: 1; }
   .hero-desc { font-size: 0.95rem; }
   .hero-scroll { display: none; }
   .tech-pill { display: none; }
+  .chat-sidebar { width: 84px; padding: 12px 8px; }
 }
 
 /* ============================================================
