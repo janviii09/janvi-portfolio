@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Hover interactions
     const interactiveElements = document.querySelectorAll(
-      'a, button, .project, .cg-card, .mp-card, .vital-chip, .sk-pills span'
+      'a, button, .cg-card, .arsenal-card, .ac-pills span, .sc-stack span'
     );
 
     interactiveElements.forEach((el) => {
@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
       el.addEventListener('mouseleave', () => document.body.classList.remove('c-hover'));
     });
 
-    document.querySelectorAll('.pv-card, .about-photo-frame').forEach((el) => {
+    document.querySelectorAll('.sc-stage, .about-photo-frame').forEach((el) => {
       el.addEventListener('mouseenter', () => document.body.classList.add('c-view'));
       el.addEventListener('mouseleave', () => document.body.classList.remove('c-view'));
     });
@@ -200,29 +200,29 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  /* ─── Interactive 3D Mockup Tilt Effect ─── */
+  /* ─── Interactive 3D Stage Subtle Tilt (Desktop Only) ─── */
   if (window.matchMedia('(hover: hover)').matches) {
-    const tiltCards = document.querySelectorAll('.pv-card');
+    const tiltCards = document.querySelectorAll('.sc-stage');
     tiltCards.forEach((card) => {
       card.addEventListener('mousemove', (e) => {
-        if (window.innerWidth <= 860) return;
+        if (window.innerWidth <= 960) return;
         const rect = card.getBoundingClientRect();
         const x = (e.clientX - rect.left) / rect.width - 0.5;
         const y = (e.clientY - rect.top) / rect.height - 0.5;
 
         if (typeof gsap !== 'undefined') {
           gsap.to(card, {
-            rotationY: x * 10,
-            rotationX: -y * 6,
+            rotationY: x * 5,
+            rotationX: -y * 3,
             duration: 0.4,
             ease: 'power1.out',
-            transformPerspective: 1000
+            transformPerspective: 1200
           });
         }
       });
 
       card.addEventListener('mouseleave', () => {
-        if (window.innerWidth <= 860) return;
+        if (window.innerWidth <= 960) return;
         if (typeof gsap !== 'undefined') {
           gsap.to(card, {
             rotationY: 0,
