@@ -267,10 +267,186 @@ body.c-view .c-text { opacity: 1; }
   pointer-events: none;
 }
 
+.hero-grid {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
 .hero-content {
-  max-width: var(--max); margin: 0 auto; width: 100%;
-  position: relative; z-index: 2;
-  display: flex; flex-direction: column; gap: 2rem;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  display: flex; flex-direction: column; gap: 1.75rem;
+}
+
+/* Watch My Projects Think — Live Pipeline Panel */
+.hero-pipeline-wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.hp-panel {
+  background: rgba(20, 18, 16, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-2);
+  border-radius: 20px;
+  padding: clamp(18px, 2.4vw, 24px);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.55), 0 0 40px rgba(255, 84, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hp-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.hp-panel-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text);
+}
+.hp-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+  animation: blink 1.8s ease-in-out infinite;
+}
+.hp-panel-hint {
+  font-size: 0.7rem;
+  color: var(--text-3);
+}
+
+.hp-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.hp-tab {
+  padding: 6px 13px;
+  border-radius: 9px;
+  border: 1px solid var(--border-2);
+  background: var(--bg-3);
+  color: var(--text-2);
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: border-color 0.2s, background 0.2s, color 0.2s, transform 0.2s var(--spring);
+}
+.hp-tab:hover {
+  border-color: rgba(255, 84, 0, 0.5);
+  color: var(--text);
+  transform: translateY(-1px);
+}
+.hp-tab.active {
+  background: rgba(255, 84, 0, 0.14);
+  border-color: var(--accent);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.hp-steps {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hp-step {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(28, 25, 23, 0.75);
+  transition: border-color 0.3s, background 0.3s, transform 0.25s var(--out4);
+  cursor: pointer;
+}
+.hp-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 28px;
+  bottom: -14px;
+  width: 1.5px;
+  background: rgba(255, 84, 0, 0.35);
+  z-index: 0;
+}
+.hp-step:hover {
+  border-color: var(--border-2);
+}
+.hp-step.active {
+  border-color: var(--accent);
+  background: rgba(255, 84, 0, 0.08);
+  box-shadow: 0 8px 24px rgba(255, 84, 0, 0.12);
+}
+.hp-step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 6px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  opacity: 0.55;
+  transition: transform 0.3s, opacity 0.3s, box-shadow 0.3s;
+}
+.hp-step.active .hp-step-dot {
+  opacity: 1;
+  transform: scale(1.25);
+  box-shadow: 0 0 10px var(--accent);
+}
+.hp-step-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.hp-step-name {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.25;
+}
+.hp-step-desc {
+  font-size: 0.74rem;
+  color: var(--text-2);
+  line-height: 1.35;
+}
+
+.hp-footer-note {
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 0.72rem;
+  color: var(--text-3);
+  line-height: 1.45;
+}
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .hero-pipeline-wrap {
+    max-width: 560px;
+  }
 }
 
 .hero-tag {
@@ -291,8 +467,8 @@ body.c-view .c-text { opacity: 1; }
 
 .hero-h1 {
   font-family: var(--serif);
-  font-size: clamp(3.5rem, 9vw, 8.5rem);
-  line-height: 0.95;
+  font-size: clamp(3.1rem, 6.2vw, 5.8rem);
+  line-height: 0.96;
   letter-spacing: -0.025em;
   display: flex; flex-direction: column;
   gap: 0.05em;
@@ -310,7 +486,7 @@ body.c-view .c-text { opacity: 1; }
 }
 .h1-line {
   display: block;
-  width: clamp(160px, 25vw, 320px);
+  width: clamp(130px, 16vw, 220px);
   margin-bottom: 0.08em;
   opacity: 0.7;
 }
