@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Hover interactions
     const interactiveElements = document.querySelectorAll(
-      'a, button, .cg-card, .arsenal-card, .ac-pills span, .sc-stack span'
+      'a, button, .cg-card, .arsenal-card, .ac-pills span, .sc-stack span, .exp-pillar, .exp-stack span'
     );
 
     interactiveElements.forEach((el) => {
